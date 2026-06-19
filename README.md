@@ -9,7 +9,6 @@ Location: Asia/Pakistan/Karachi
 Status: Open to opportunities 🚀
 ```
 
-![Profile Banner](https://github.com/user-attachments/assets/eb7507e9-852e-4962-a040-beba9e967111)
 
 ##  About Me
 **A Security Engineer | Ethical Hacker | Backend Developer**
